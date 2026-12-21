@@ -1,5 +1,5 @@
 context:
-  version: "1.1.0.7"
+  version: "1.1.0.8"
 
 package:
   name: yggdrasil-rapidjson
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/cropsinsilico/yggdrasil-rapidjson/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3b9a62d04b3730d0b4039ae71b0a3b0c231e7381badc4a41f8316d888f3f84c9
+  sha256: d0892351d55d89d0a7fbc5ef5ba04ea667cc1bbf5e83f5bfa4c959fc4197b51d
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   run_exports:
